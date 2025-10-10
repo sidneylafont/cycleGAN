@@ -12,3 +12,9 @@ Image-to-Image translation is a computer vision problem that attempts to transla
 
 * CycleGAN_Monet_research_paper.pdf: Final research paper summarizing my project, related work, methodology/implementation, experiments/results, and references
 * cycleGAN.ipynb: Implementation of CycleGAN in Python using TensorFlow, training, and testing  
+
+# Architecture
+
+The complete model includes two Generators, F(X) → Y and G(Y) → X, which convert regular photos to the Monet painting domain style, X, and Monet paintings to regular photo domain style, Y. It also includes two discriminators, DX(x) and DY (y), which determine how indistinguishable an image is from the Monet painting or photo domain style. Both F(X) and G(Y) are trained at the same time through the cyclic training process which is described in fig. 6, which is based on the model from
+
+For specific Generator and Discriminator Architecturs refer to figures 4 & 5 in the research paper
